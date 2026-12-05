@@ -149,18 +149,13 @@ The system supports the following mathematical operations.
 
 The complete circuit was assembled and implemented inside an enclosure. The microphone is placed inside the enclosure, while the OLED display is accessible externally for displaying the recognized mathematical expression and calculated result.
 
-## 10. Project Demonstration
 
-A demonstration video of the working prototype will be added here.
-
-**Demo Video:** [Add your video link here]
-
-## 11. Source Code
+## 10. Source Code
 
 The Arduino source code is available in this repository.
 
 
-## 12. Future Improvements
+## 11. Future Improvements
 
 - Offline speech recognition
 - Improved voice command accuracy
